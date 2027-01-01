@@ -4,10 +4,15 @@ I use Home Assistant across three homes. These are my notes on deciding when to 
 
 ![Illustrated overview of the three-home setup](architecture-01.jpeg)
 
+## January 2027 update
+
+[What changed in the lab](january-lab.md) covers two EV deadlines, phase limits, PV forecast calibration, Spanish billing regressions and my read-only Hemanlab MCP demo. Try the [overnight simulator](https://github.com/Hethemaniac/ha-solar-battery-lab) or run [synthetic diagnostics](diagnostics.py) locally.
+
 ## Start with a project
 
 | Project | Read the article | Try the code |
 | --- | --- | --- |
+| Hemanlab MCP and diagnostic case review | [Walkthrough](january-lab.md) | [Local server](mcp_demo.py) · [Client check](check_mcp.py) |
 | Three homes, wall tablets, robots and change review | [Architecture](architecture.md) · [Community](https://community.home-assistant.io/t/1041284) | [Read-only monitoring notes](mini-soc.md) · [Alert grouping](availability_demo.py) |
 | PV forecasts, BYD storage, two EVs and three phases | [Energy management](energy.md) · [Community](https://community.home-assistant.io/t/1041406) | [Solar & Battery Lab](https://github.com/Hethemaniac/ha-solar-battery-lab) |
 | 33 cameras, incident grouping and local AI captions | [Frigate](frigate.md) · [Community](https://community.home-assistant.io/t/1041423) | [Incident replay](incident_demo.py) |
@@ -32,7 +37,7 @@ The first example turns six synthetic observations into three camera alerts, pre
 
 ## About this collection
 
-This snapshot contains my own articles and replies through 28 December 2026. Each entry links to the original message so you can read the full conversation and any later corrections. The other participants' comments stay on the forum. The third-party projects linked here belong to their respective authors.
+The original articles and replies cover the period through 28 December 2026. The January update documents subsequent experiments. Each entry links to the original message so you can read the full conversation and any later corrections. The other participants' comments stay on the forum. The third-party projects linked here belong to their respective authors.
 
 The illustrations include mock-ups and synthetic data. The economic follow-ups identify estimates derived from historical measurements separately. The examples describe one installation and omit private configuration, credentials, live camera feeds and equipment controls.
 
